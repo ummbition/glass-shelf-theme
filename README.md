@@ -37,7 +37,6 @@ The **[Glass Shelf Companion](https://github.com/ummbition/glass-shelf-plugin) p
 
 ## Supported platforms
 
-- **Built mainly for desktop (Windows) and Android.**
 - On phones, blur is turned off to keep things smooth.
 - On iPhone and iPad, refraction does not work, so only blur is applied.
 - On macOS, we recommend leaving Obsidian's Translucent window setting (Settings → Appearance → Advanced) off. With it on, translucent areas get painted over again each time they redraw and gradually turn darker. This is a limit on the Obsidian and Electron side that the theme and plugin cannot fix.
